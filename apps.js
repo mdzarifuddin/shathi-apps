@@ -514,12 +514,12 @@ window.APPS = [
       "#7c3aed",
       "#1e3a8a"
     ],
-    "version": "1.0.0 (build 37)",
+    "version": "1.0.0 (build 51)",
     "size": "99.3 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
     "file": "porar-shathi-build30.apk",
     "sha256": "7cd1a6696bb1ef5bdeed9ef6a36ed91e60c313871ee5f0913e99c2e34e385fc5",
-    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. Screenshots are from build 37 (light and dark mode, student, teacher and admin).",
+    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 51: redesigned screens, a bigger General Knowledge section and Bangla / English 2nd paper admission questions arranged by chapter and topic. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
     "features": [
       [
         "Premium home",
@@ -607,10 +607,10 @@ window.APPS = [
       ],
       [
         "Updates inside the app",
-        "The app checks for new builds and updates itself, so you always get the latest one (now build 37)."
+        "The app checks for new builds and updates itself, so you always get the latest one (now build 51)."
       ]
     ],
-    "notes": "Large download (98.6 MB). The file here is the first installer; on first launch the app offers the update popup and moves to build 37. Works on 64-bit ARM phones, which is nearly all modern Android devices.",
+    "notes": "Large download (98.6 MB). The file here is the first installer; on first launch the app offers the update popup and moves to build 51. Works on 64-bit ARM phones, which is nearly all modern Android devices.",
     "shots": [
       {
         "src": "img/shots/porar-s01.jpg",
