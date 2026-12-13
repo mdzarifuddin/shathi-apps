@@ -13,11 +13,11 @@ window.APPS = [
       "#1e40af"
     ],
     "glyph": "R",
-    "version": "1.2 (build 14)",
-    "size": "15.8 MB",
+    "version": "1.3 (build 15)",
+    "size": "18.5 MB",
     "android": "Android 7.0+",
-    "file": "rapid-office-pro-1.2.apk",
-    "sha256": "20d721ced67aac54d46e6881d6d2d5192e7d1c70411536f35ab32347b62c25a6",
+    "file": "rapid-office-pro-1.3.apk",
+    "sha256": "60b86bb59f420d06bdd6e0c051267e4d3771992f83cba144cd22ebdb54f9d7d9",
     "about": "Open PDF, Word, Excel, PowerPoint, OpenDocument, CSV, e-books and plain text in one light app. Files are recognised by their content, not their name, and large spreadsheets open in seconds.",
     "features": [
       [
@@ -37,7 +37,11 @@ window.APPS = [
       ],
       [
         "Slide show mode",
-        "Full-screen presentations, swipe or tap to move, rotates with the phone."
+        "Full-screen presentations with their transitions and click-by-click animations; tap or swipe to move, rotates with the phone."
+      ],
+      [
+        "PowerPoint looks right",
+        "PPTX slides keep their backgrounds, theme colours, matching fonts, shapes, pictures and tables. Charts show as a marked box."
       ],
       [
         "Whole-phone search",
