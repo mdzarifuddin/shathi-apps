@@ -54,6 +54,8 @@ a{color:inherit}
 .btn::before{content:"⬇"}
 .btn:hover,.btn:focus-visible{transform:translateY(-2px);outline:2px solid #fff;outline-offset:3px}
 .btn.disabled{opacity:.6}.btn.disabled::before{content:""}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:rgba(255,255,255,.16);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.5)}
 
 
 .block{margin-top:34px}.block h2{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}.block>p{margin:0;color:var(--muted);max-width:720px}

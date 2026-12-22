@@ -27,8 +27,15 @@
   }
 
   // Downloads are served from this same site (downloads/), only for file names listed in apps.js.
+  // A file over GitHub's 100 MB limit for this repo comes from the app's own release instead:
+  // `release` is "Repo/tag" under github.com/mdzarifuddin, never any other site.
+  function releaseUrl(app, file) {
+    var m = /^([A-Za-z0-9._-]+)\/([A-Za-z0-9._-]+)$/.exec(app.release || "");
+    return m ? "https://github.com/mdzarifuddin/" + m[1] + "/releases/download/" + m[2] + "/" + file : null;
+  }
   function downloadUrl(app) {
     if (!/^[A-Za-z0-9._-]+\.apk$/.test(app.file)) return null;
+    if (app.release) return releaseUrl(app, app.file);
     return "downloads/" + app.file;
   }
   function find(id) {
@@ -178,6 +185,13 @@
     t.appendChild(el("p", "lead", app.tagline));
     var row = el("div", "actions");
     row.appendChild(downloadButton(app));
+    // An app that also runs on Windows: its installer comes from the same release.
+    if (app.windows && /^[A-Za-z0-9._-]+\.exe$/.test(app.windows.file) && releaseUrl(app, app.windows.file)) {
+      var win = el("a", "btn alt", "Windows installer · " + app.windows.size);
+      win.href = releaseUrl(app, app.windows.file);
+      win.rel = "noopener noreferrer";
+      row.appendChild(win);
+    }
     t.appendChild(row);
     t.appendChild(el("p", "small", "Version " + app.version + " · " + app.android));
     var liveStat = el("p", "small livestat");

@@ -88,6 +88,161 @@ window.APPS = [
     ]
   },
   {
+    "id": "file-manager-pro",
+    "name": "File Manager Pro",
+    "tagline": "Tabs, a private vault and every document reader in one file manager.",
+    "category": "Utility",
+    "icon": "img/file-manager-pro.png",
+    "color": [
+      "#2f6fde",
+      "#1d4fb0"
+    ],
+    "glyph": "F",
+    "version": "0.3.0",
+    "size": "17.0 MB",
+    "android": "Android 11+",
+    "file": "file-manager-pro-0.3.0.apk",
+    "sha256": "0c519fdc6e26574a42f20c84e05594f8ce483ea755c0e08a57d22575e2dd9e4b",
+    "about": "Browse, copy, move and clean up the phone's storage and SD card. Every place opens in its own tab, documents and archives open inside the app, and private files go into an encrypted vault. No ads, no account, no tracking.",
+    "features": [
+      [
+        "Home at a glance",
+        "Images, Movies, Documents, Music and Apps, storage used, new files and bookmarks on one screen.",
+        0
+      ],
+      [
+        "Tabs",
+        "Each place gets its own tab; swipe between them. Open folders come back after the app is closed.",
+        2
+      ],
+      [
+        "Folders show what is inside",
+        "Folder icons show photos, videos, music, PDF, Word, Excel, slides, ZIP or apps, and an empty folder looks empty.",
+        2
+      ],
+      [
+        "Grid or list",
+        "Switch any file screen between a grid and a list that shows item counts and dates.",
+        3
+      ],
+      [
+        "Apps",
+        "See installed apps with their size; tap to open or for app info, hold to uninstall.",
+        1
+      ],
+      [
+        "Safe copy and move",
+        "Keep both, replace or skip when a name is taken. Moving to the SD card copies, checks the copy, then removes the original."
+      ],
+      [
+        "Private vault",
+        "Files are encrypted with AES-256 behind their own PIN and open only inside the app. A recovery key is shown once."
+      ],
+      [
+        "Archives",
+        "Look inside ZIP, RAR, 7z and TAR files and extract them; make ZIP files with an optional password."
+      ],
+      [
+        "Documents inside the app",
+        "PDF, Word, Excel, PowerPoint, OpenDocument, CSV and e-books open in the built-in readers."
+      ],
+      [
+        "Cleaner and analyzer",
+        "Find what fills the phone, old temporary files, empty folders, APK installers and duplicate files."
+      ],
+      [
+        "Player and text editor",
+        "Videos and music play one after another through the folder; notes and code files can be edited."
+      ],
+      [
+        "Updates itself",
+        "Finds new versions and installs them after one tap. Side menu, About, Check for updates."
+      ]
+    ],
+    "notes": "Needs 'All files access' to manage your files. Batch rename, recycle bin and app lock are included.",
+    "shots": [
+      {
+        "src": "img/shots/fmp-1.jpg",
+        "title": "Home",
+        "text": "Categories, storage, tools and new files on one screen."
+      },
+      {
+        "src": "img/shots/fmp-2.jpg",
+        "title": "Apps",
+        "text": "Installed apps with their size, in a grid."
+      },
+      {
+        "src": "img/shots/fmp-3.jpg",
+        "title": "Folder icons",
+        "text": "Each folder shows what it mostly holds."
+      },
+      {
+        "src": "img/shots/fmp-4.jpg",
+        "title": "List view",
+        "text": "Item counts and dates for every folder."
+      }
+    ]
+  },
+  {
+    "id": "rapid-browser",
+    "name": "Rapid Browser",
+    "tagline": "A private, family-safe browser for Android and Windows.",
+    "category": "Internet",
+    "icon": "img/rapid-browser.png",
+    "color": [
+      "#0e8f96",
+      "#0b5560"
+    ],
+    "glyph": "R",
+    "version": "0.1.1",
+    "size": "159.6 MB",
+    "android": "Android 8.0+, 64-bit phones · Windows 10/11",
+    "file": "Rapid-Browser-0.1.1-android.apk",
+    "release": "Rapid-Browser/v0.1.1",
+    "sha256": "d48dde7a292320553d658fb7e6a2af3350d30f4631426a75b03d91790d47d7c3",
+    "windows": {
+      "file": "Rapid-Browser-Setup-0.1.1.exe",
+      "size": "124.0 MB"
+    },
+    "about": "A browser with ad blocking, adult-site blocking, a free VPN and a fast download manager built in. On Android it runs on the Firefox engine, on Windows on Chromium. Both versions update themselves.",
+    "features": [
+      [
+        "Ads and trackers blocked",
+        "uBlock Origin is built in on Android; on Windows EasyList and uBlock rules are updated daily."
+      ],
+      [
+        "Adult sites always blocked",
+        "About 83,000 listed sites, address words and a family DNS filter, also with the VPN on and in private tabs. There is no switch to turn it off."
+      ],
+      [
+        "Free VPN over Tor",
+        "One tap, no account. Shows the country sites see."
+      ],
+      [
+        "Fast downloads",
+        "Up to 16 connections per file, pause and resume, and it carries on after the app was closed."
+      ],
+      [
+        "YouTube tools",
+        "Download a video from 144p to 2160p or as MP3, double tap to skip 10 seconds, small window and sound in the background."
+      ],
+      [
+        "Passwords behind a PIN",
+        "Saved sign-ins are encrypted, filled in only on the exact site and hidden from screenshots."
+      ],
+      [
+        "Profiles and private tabs",
+        "Separate profiles, private tabs, bookmarks import, translation to English and save as PDF."
+      ],
+      [
+        "Updates itself",
+        "Checks for new versions, downloads them in the background and offers Install. Android asks once before installing."
+      ]
+    ],
+    "notes": "Large file: it is downloaded from the app's GitHub release. Android: 64-bit ARM phones only. Windows: the installer is not code-signed, so Windows may show a SmartScreen warning (More info, Run anyway).",
+    "shots": []
+  },
+  {
     "id": "pothshathi",
     "name": "PothShathi",
     "tagline": "Dhaka bus, intercity bus and metro fares in one place.",
