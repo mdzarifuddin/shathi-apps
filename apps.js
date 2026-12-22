@@ -98,21 +98,21 @@ window.APPS = [
       "#1d4fb0"
     ],
     "glyph": "F",
-    "version": "0.3.0",
-    "size": "17.0 MB",
+    "version": "0.4.0",
+    "size": "17.2 MB",
     "android": "Android 11+",
-    "file": "file-manager-pro-0.3.0.apk",
-    "sha256": "0c519fdc6e26574a42f20c84e05594f8ce483ea755c0e08a57d22575e2dd9e4b",
+    "file": "file-manager-pro-0.4.0.apk",
+    "sha256": "bfc91e59065a98e334bc4844a83b8a68ee20d2dd53688a66ec656907cf12d5ae",
     "about": "Browse, copy, move and clean up the phone's storage and SD card. Every place opens in its own tab, documents and archives open inside the app, and private files go into an encrypted vault. No ads, no account, no tracking.",
     "features": [
       [
         "Home at a glance",
-        "Images, Movies, Documents, Music and Apps, storage used, new files and bookmarks on one screen.",
+        "Images, Videos, Documents, Music and Apps, storage used, new files and favorites on one screen.",
         0
       ],
       [
         "Tabs",
-        "Each place gets its own tab; swipe between them. Open folders come back after the app is closed.",
+        "Each place gets its own tab and Home stays fixed at the start. Open folders come back after the app is closed.",
         2
       ],
       [
@@ -127,7 +127,7 @@ window.APPS = [
       ],
       [
         "Apps",
-        "See installed apps with their size; tap to open or for app info, hold to uninstall.",
+        "See installed apps with their size; hold one to share or save its APK, open its info or uninstall it.",
         1
       ],
       [
@@ -148,11 +148,15 @@ window.APPS = [
       ],
       [
         "Cleaner and analyzer",
-        "Find what fills the phone, old temporary files, empty folders, APK installers and duplicate files."
+        "A storage ring shows what fills the phone; the cleaner finds temporary files, empty folders, APK files and duplicates and shows what it freed."
       ],
       [
-        "Player and text editor",
-        "Videos and music play one after another through the folder; notes and code files can be edited."
+        "Video and music player",
+        "Double tap to skip 10 s, swipe for volume and brightness, lock, rotate, custom speed and a floating window. Keeps playing in a small player after Back."
+      ],
+      [
+        "Open as",
+        "Open any file as text, video, music, picture, PDF or archive, and make it the default for that file type."
       ],
       [
         "Updates itself",
@@ -169,7 +173,7 @@ window.APPS = [
       {
         "src": "img/shots/fmp-2.jpg",
         "title": "Apps",
-        "text": "Installed apps with their size, in a grid."
+        "text": "Installed apps with their size, in a grid. Home stays fixed among the tabs."
       },
       {
         "src": "img/shots/fmp-3.jpg",
