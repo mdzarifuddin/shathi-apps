@@ -89,7 +89,7 @@ window.APPS = [
   },
   {
     "id": "file-manager-pro",
-    "name": "File Manager Pro",
+    "name": "Rapid File Manager",
     "tagline": "Tabs, a private vault and every document reader in one file manager.",
     "category": "Utility",
     "icon": "img/file-manager-pro.png",
@@ -98,11 +98,11 @@ window.APPS = [
       "#1d4fb0"
     ],
     "glyph": "F",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "size": "17.2 MB",
     "android": "Android 11+",
-    "file": "file-manager-pro-0.4.0.apk",
-    "sha256": "bfc91e59065a98e334bc4844a83b8a68ee20d2dd53688a66ec656907cf12d5ae",
+    "file": "rapid-file-manager-0.4.1.apk",
+    "sha256": "f536b695f7fbbdc61c483b304feb397999673d12ad80af60946ecf699793ecc5",
     "about": "Browse, copy, move and clean up the phone's storage and SD card. Every place opens in its own tab, documents and archives open inside the app, and private files go into an encrypted vault. No ads, no account, no tracking.",
     "features": [
       [
