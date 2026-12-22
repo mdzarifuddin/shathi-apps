@@ -98,17 +98,25 @@ window.APPS = [
       "#1d4fb0"
     ],
     "glyph": "F",
-    "version": "0.4.1",
+    "version": "0.5.0",
     "size": "17.2 MB",
     "android": "Android 11+",
-    "file": "rapid-file-manager-0.4.1.apk",
-    "sha256": "f536b695f7fbbdc61c483b304feb397999673d12ad80af60946ecf699793ecc5",
+    "file": "rapid-file-manager-0.5.0.apk",
+    "sha256": "fef64488be00be23f1a81959fdfecc76ce45b751582b3337af95956c046d6e47",
     "about": "Browse, copy, move and clean up the phone's storage and SD card. Every place opens in its own tab, documents and archives open inside the app, and private files go into an encrypted vault. No ads, no account, no tracking.",
     "features": [
       [
         "Home at a glance",
         "Images, Videos, Documents, Music and Apps, storage used, new files and favorites on one screen.",
         0
+      ],
+      [
+        "Gallery folders",
+        "Images, Videos and Music are grouped by folder; tap a folder name to fold it away."
+      ],
+      [
+        "Android/data access",
+        "With the Shizuku app running, open and manage Android/data and Android/obb."
       ],
       [
         "Tabs",
@@ -152,7 +160,7 @@ window.APPS = [
       ],
       [
         "Video and music player",
-        "Double tap to skip 10 s, swipe for volume and brightness, lock, rotate, custom speed and a floating window. Keeps playing in a small player after Back."
+        "Double tap to skip 10 s, swipe for volume and brightness, lock, rotate, custom speed and a floating window you can move and resize. Keeps playing in a small player after Back."
       ],
       [
         "Open as",
