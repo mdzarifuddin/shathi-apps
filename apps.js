@@ -752,13 +752,13 @@ window.APPS = [
       "#7c3aed",
       "#1e3a8a"
     ],
-    "version": "1.0.0 (build 56)",
+    "version": "1.0.0 (build 57)",
     "size": "143.2 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
-    "file": "porar-shathi-build56.apk",
-    "release": "shathi-apps/porar-shathi-build56",
-    "sha256": "51f9982eea28049f27d207c0c1571dd23eb7454be50d9f95f4de284f39d2976a",
-    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 56: step-by-step math solutions, rewritten higher math, cleaner formulas, English chapter names in English, a Premium card with provisional Premium until payment is checked, payment notifications and one-menu sorting. Installed apps update themselves. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
+    "file": "porar-shathi-build57.apk",
+    "release": "shathi-apps/porar-shathi-build57",
+    "sha256": "59f7da3b291367bbd651abb95f79a542b3a45424a554be80c90bae2aeaabeb3b",
+    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 57: long equations wrap instead of scrolling sideways, formulas typeset like the book, more reliable data loading with automatic retries and smoother long lists. Installed apps update themselves. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
     "features": [
       [
         "Premium home",
