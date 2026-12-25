@@ -3,6 +3,73 @@
 // `shots` are real screenshots; a feature's 3rd item is the index of the shot that shows it.
 window.APPS = [
   {
+    "id": "job-shathi",
+    "name": "Job Shathi (জব সাথী)",
+    "tagline": "Bangladeshi job exam preparation: BCS, bank, primary, NTRCA and more.",
+    "category": "Education",
+    "icon": "img/job-shathi.png",
+    "color": [
+      "#0f9d84",
+      "#1d4ed8"
+    ],
+    "version": "1.0.0 (build 82)",
+    "size": "200.1 MB",
+    "android": "Android 7.0+ (64-bit ARM phones)",
+    "release": "shathi-apps/job-shathi-82",
+    "file": "job-shathi-1.0.0-82.apk",
+    "sha256": "e0bf69626231eed42651e228e24608fb8b2f7ae91cf99f9f1f7ea6cde25da932",
+    "about": "A Bangla job exam preparation app with over 1.2 lakh questions from past exams, explanations, mock exams, wrong-answer revision and a daily study plan. Needs a free account (mobile number and password) and internet for the first start.",
+    "features": [
+      [
+        "Daily study plan",
+        "Revision of wrong answers, weak topics and new reading every day.",
+        0
+      ],
+      [
+        "Question bank",
+        "MCQ and written questions by subject, with the exams they came from and an explanation.",
+        1
+      ],
+      [
+        "Mock exams",
+        "Your own subjects, count and time, with optional negative marking and model test patterns.",
+        2
+      ],
+      [
+        "Progress",
+        "Statistics, streak, XP and a leaderboard.",
+        3
+      ],
+      [
+        "Updates inside the app",
+        "New app versions and new questions are offered inside the app.",
+        0
+      ]
+    ],
+    "shots": [
+      {
+        "src": "img/shots/jobshathi-1.jpg",
+        "title": "Home",
+        "text": "Daily plan, streak, accuracy and shortcuts."
+      },
+      {
+        "src": "img/shots/jobshathi-2.jpg",
+        "title": "Question bank",
+        "text": "Every MCQ with its source exams and an explanation."
+      },
+      {
+        "src": "img/shots/jobshathi-3.jpg",
+        "title": "Mock exam",
+        "text": "Choose subjects, number of questions, time and negative marking."
+      },
+      {
+        "src": "img/shots/jobshathi-4.jpg",
+        "title": "Statistics",
+        "text": "Solved, accuracy, streak and syllabus coverage."
+      }
+    ]
+  },
+  {
     "id": "rapid-office-pro",
     "name": "Rapid Office Pro",
     "tagline": "A fast reader for every document on your phone.",
