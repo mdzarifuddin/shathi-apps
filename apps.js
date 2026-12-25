@@ -752,13 +752,13 @@ window.APPS = [
       "#7c3aed",
       "#1e3a8a"
     ],
-    "version": "1.0.0 (build 59)",
-    "size": "143.3 MB",
+    "version": "1.0.0 (build 60)",
+    "size": "144.8 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
-    "file": "porar-shathi-build59.apk",
-    "release": "shathi-apps/porar-shathi-build59",
-    "sha256": "0bd0cbd18f655157edfa70ec7aba8b07962bd7431dfe0873aa125eb1118ab28e",
-    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 59: higher math shows only the ক tab, and garbled maths in higher math and physics questions is rewritten book-style.",
+    "file": "porar-shathi-build60.apk",
+    "release": "shathi-apps/porar-shathi-build60",
+    "sha256": "b29d7fc009e4bfcfb063ea2dd213602c57b6e493d5358b98f070582d011d5c52",
+    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 60: pinch zoom also enlarges formulas, matrices drawn as real matrices, higher-math chapters and creative-question stems cleaned, and the formula tab shows formulas only.",
     "features": [
       [
         "Premium home",
