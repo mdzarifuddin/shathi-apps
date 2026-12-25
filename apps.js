@@ -752,13 +752,13 @@ window.APPS = [
       "#7c3aed",
       "#1e3a8a"
     ],
-    "version": "1.0.0 (build 55)",
-    "size": "142.4 MB",
+    "version": "1.0.0 (build 56)",
+    "size": "143.2 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
-    "file": "porar-shathi-build55.apk",
-    "release": "shathi-apps/porar-shathi-build55",
-    "sha256": "b6105cf740318e55364957b5ee556001b8d025cca03aec0a870c039de8ef755b",
-    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 55: question pictures that were only text are now real text, many more CQ answers and worked solutions for physics, chemistry, higher math, biology and ICT, fixed units and formulas, fewer repeated questions, and new study tools (doubt note, hard-question sort, spaced revision). Installed apps update themselves. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
+    "file": "porar-shathi-build56.apk",
+    "release": "shathi-apps/porar-shathi-build56",
+    "sha256": "51f9982eea28049f27d207c0c1571dd23eb7454be50d9f95f4de284f39d2976a",
+    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 56: step-by-step math solutions, rewritten higher math, cleaner formulas, English chapter names in English, a Premium card with provisional Premium until payment is checked, payment notifications and one-menu sorting. Installed apps update themselves. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
     "features": [
       [
         "Premium home",
