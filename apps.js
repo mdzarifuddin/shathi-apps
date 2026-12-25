@@ -685,12 +685,13 @@ window.APPS = [
       "#7c3aed",
       "#1e3a8a"
     ],
-    "version": "1.0.0 (build 51)",
-    "size": "99.3 MB",
+    "version": "1.0.0 (build 54)",
+    "size": "142.4 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
-    "file": "porar-shathi-build30.apk",
-    "sha256": "7cd1a6696bb1ef5bdeed9ef6a36ed91e60c313871ee5f0913e99c2e34e385fc5",
-    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 51: redesigned screens, a bigger General Knowledge section and Bangla / English 2nd paper admission questions arranged by chapter and topic. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
+    "file": "porar-shathi-build54.apk",
+    "release": "shathi-apps/porar-shathi-build54",
+    "sha256": "320f466686bddaa613289b913881449f7bc304706762affd0eef58ed7be8d803",
+    "about": "A Bangla exam-prep app for HSC students and teachers in Bangladesh, with a large offline question bank, mock and live exams, friend duels and an AI study coach. New in build 54: question pictures that were only text are now real text, many more CQ answers and worked solutions for physics, chemistry, higher math, biology and ICT, fixed units and formulas, fewer repeated questions, and new study tools (doubt note, hard-question sort, spaced revision). Installed apps update themselves. The screenshots are from an earlier build (light and dark mode, student, teacher and admin).",
     "features": [
       [
         "Premium home",
