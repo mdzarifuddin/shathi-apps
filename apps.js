@@ -13,11 +13,11 @@ window.APPS = [
       "#1e40af"
     ],
     "glyph": "R",
-    "version": "1.3 (build 15)",
+    "version": "1.4 (build 16)",
     "size": "18.5 MB",
     "android": "Android 7.0+",
-    "file": "rapid-office-pro-1.3.apk",
-    "sha256": "60b86bb59f420d06bdd6e0c051267e4d3771992f83cba144cd22ebdb54f9d7d9",
+    "file": "rapid-office-pro-1.4.apk",
+    "sha256": "dc2cfeb4a0c39edb260b4218e23871d65ed13c1e307e4749635c8cfdcf197e8b",
     "about": "Open PDF, Word, Excel, PowerPoint, OpenDocument, CSV, e-books and plain text in one light app. Files are recognised by their content, not their name, and large spreadsheets open in seconds.",
     "features": [
       [
@@ -98,11 +98,11 @@ window.APPS = [
       "#1d4fb0"
     ],
     "glyph": "F",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "size": "17.2 MB",
     "android": "Android 11+",
-    "file": "rapid-file-manager-0.5.0.apk",
-    "sha256": "fef64488be00be23f1a81959fdfecc76ce45b751582b3337af95956c046d6e47",
+    "file": "rapid-file-manager-0.5.1.apk",
+    "sha256": "f79a21bb5c5e820493d0aa865e8c31b0e67dd06ffc2be8471b65b862778019bc",
     "about": "Browse, copy, move and clean up the phone's storage and SD card. Every place opens in its own tab, documents and archives open inside the app, and private files go into an encrypted vault. No ads, no account, no tracking.",
     "features": [
       [
@@ -340,11 +340,11 @@ window.APPS = [
       "#7c3aed",
       "#4c1d95"
     ],
-    "version": "1.4.0",
+    "version": "1.4.2",
     "size": "58.6 MB",
     "android": "Android 7.0+",
-    "file": "life-tracker-pro-1.4.0.apk",
-    "sha256": "f836b68f99ba8d787d46548d120c37dc60dae0a3c2a6ccad157a07b8dcd512be",
+    "file": "life-tracker-pro-1.4.2.apk",
+    "sha256": "3ee5c530cac8f9c21a5228551ac045c442acac671496c46d3ecab505e6b81fa7",
     "about": "An offline-first personal life-management app for private tutors, university students, thesis researchers and government-job aspirants in Bangladesh. Dark mode by default, built for one-hand use.",
     "features": [
       [
