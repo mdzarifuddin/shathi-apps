@@ -12,12 +12,12 @@ window.APPS = [
       "#0f9d84",
       "#1d4ed8"
     ],
-    "version": "1.0.0 (build 87)",
-    "size": "200.8 MB",
+    "version": "1.0.0 (build 88)",
+    "size": "200.9 MB",
     "android": "Android 7.0+ (64-bit ARM phones)",
-    "release": "shathi-apps/job-shathi-87",
-    "file": "job-shathi-1.0.0-87.apk",
-    "sha256": "bb87ff5c45612aa1e787b8ff23caff472308abb7fc7573580bc92445f10f9bca",
+    "release": "shathi-apps/job-shathi-88",
+    "file": "job-shathi-1.0.0-88.apk",
+    "sha256": "939b95a7706931ceca1b9ce363d7390dc9959bec24a69517e6f465218e2e0b73",
     "about": "A Bangla job exam preparation app with over 1.2 lakh questions from past exams, explanations, mock exams, wrong-answer revision and a daily study plan. Needs a free account (mobile number and password) and internet for the first start. Free to use with daily limits; Premium is optional.",
     "features": [
       [
